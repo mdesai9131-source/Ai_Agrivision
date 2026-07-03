@@ -1,0 +1,22 @@
+# AI Agrivision
+
+AI Agrivision is a crop disease detection web app with:
+- React frontend with login, signup, dashboard, prediction, and history pages
+- Node.js/Express backend with JWT-based auth
+- MongoDB storage for users and prediction history
+- Python AI service for crop disease prediction
+
+## Run locally
+
+1. Install dependencies
+   npm install
+   pip install flask
+
+2. Start the Python AI service
+   python ai_service.py
+
+3. Start the backend
+   npm run dev:server
+
+4. Start the frontend
+   npm run dev
